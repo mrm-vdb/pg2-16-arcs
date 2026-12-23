@@ -16,3 +16,7 @@ python -I recheck.py
 The Python audit checks the point list, field arithmetic and all 273 line intersections. The second command recompiles the 19 Lean modules in a temporary directory, without Mathlib. The final statement is [Model16.maximum_146](Maximum.lean). The build checks that its only axioms are `propext`, `Classical.choice` and `Quot.sound`.
 
 Coordinates use the field GF(2)[x]/(x⁴+x+1): the four bits of each label are the coefficients in increasing order of degree. Each projective point is normalised so that its first nonzero coordinate is 1.
+
+## Other bounds (proof drafts)
+
+[Three further bounds](additional-bounds/README.md) for line caps 9, 13 and 14 are included as separate proof candidates. The 146-point Lean theorem does not verify their upper bounds; the coordinate checks concern the given constructions only.
